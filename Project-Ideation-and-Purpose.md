@@ -1,1 +1,1 @@
-Welcome to the Daji-Coders wiki!
+Welcome to the Daji-Coders wiki! Our webpage is an interactive site called TravelHub. We have added numerous features for our users to learn about popular tourist destinations, vacation attractions, fun ideas, food, a personal blog, and much more. Our purpose is to provide users with a platform to organize their travels and learn about various locations.
