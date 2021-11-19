@@ -1,0 +1,1 @@
+VacationHub is very user-friendly and here is the navigation guide for our website.
