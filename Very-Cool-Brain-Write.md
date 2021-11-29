@@ -26,9 +26,6 @@ The Foodie Finder™ shows users a list of restaurants in the area of their choi
 ***
 
 # Milestones
-1. ## Establish/design a general layout of the website
-a. Create layout.html pages that can be extended to by our website pages
-2. Create a Map
-a. Create a map in which users can select different regions/travel spots.
-3. Create the main pages for our website
-a. Implement the features listed above
+1. Establish/design a general layout of the website - Create layout.html pages that can be extended to by our website pages
+2. Create a Map - Create a map in which users can select different regions/travel spots.
+3. Create the main pages for our website - Implement the features listed above
