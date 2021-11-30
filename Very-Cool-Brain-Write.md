@@ -16,8 +16,8 @@ We plan on including a variety of features that users can navigate through in or
 This feature allows users to register profiles on the website, as well as plan vacations. Users can either use preexisting tour packages, or they can create their own itineraries. Users can utilize the features below in order to enhance their planning experience. 
 ## Hotel Hunter™ 
 This feature will allow users to search for hotels in the area that they plan to visit, as well as reserve rooms and view ratings. 
-## Fun-Times :)
-The Fun-Times :) lists activities in the areas that users wish to travel to, and results be filtered based on relevance, location, and price. 
+## Fun-Times ;)
+The Fun-Times ;) lists activities in the areas that users wish to travel to, and results be filtered based on relevance, location, and price. 
 ## Fly Easy
 Our Fly Easy will allow users to easily locate flights to a destination of their choice, and sort the listings based on price or airline. 
 ## Foodie Finder™ 
