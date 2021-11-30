@@ -12,7 +12,7 @@ Our goal is to create a website where users can learn about their next travel de
 
 # Specifications
 We plan on including a variety of features that users can navigate through in order to prepare for their next vacation. 
-## Travel Planner
+## Travelogue
 This feature allows users to register profiles on the website, as well as plan vacations. Users can either use preexisting tour packages, or they can create their own itineraries. Users can utilize the features below in order to enhance their planning experience. 
 ## Hotel Hunter™ 
 This feature will allow users to search for hotels in the area that they plan to visit, as well as reserve rooms and view ratings. 
