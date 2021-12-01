@@ -1,0 +1,1 @@
+The github community guidelines are created to help all scrum team members to contribute to the project in an efficient way.
