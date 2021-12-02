@@ -7,8 +7,7 @@
 * Domain name: VacationHub.com; **Then connect server to domain**
 * **Create service file to run Web Application**
 * **Set up NginX for HTTP in Web Applications**
-* **DNS routing to the server**
-* **Certbot for secure Web Application**
+
 ### After Deployment...
 > * Pull from GitHub
 > * Check for updates / Update any dependencies
