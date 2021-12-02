@@ -11,6 +11,10 @@
 ## Pull Requests and Branches:
 * During the process of pull requests, keep in mind the following goals:
   * Maintain the quality of Daji Coders/Vacation Hub
-## Forks:
-## Branch Creation and Apply Branches:
+  * When applying changes, make sure the changes are important and productive, and not unnecessary.
+* Once you have finished with a part of a page, and you committed and pushed that code to your branch, create a pull request to merge the changes back to the base branch/main.
+* Always create a branch from an existing branch.
+* Branches will be needed when 2 or more team members are working on the same project. This applies if they are working on the same page, same API, same technical, same function, etc.
+* Branches are unnecessary if a team member is working on their own part of the website by themself. In that case, they only need to follow the Community Guidelines.
+
 
