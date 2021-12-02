@@ -4,7 +4,7 @@
 >  `flask==version`
 * **Java Web Application to input SSH into the server**
 * Domain name: VacationHub.com; **Then connect server to domain**
-### To update:
+### To update
 > * Pull from GitHub
 > * Reinstall Java App
 > * Restart Service File
