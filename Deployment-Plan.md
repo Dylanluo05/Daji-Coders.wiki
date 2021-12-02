@@ -11,5 +11,5 @@
 * **Certbot for secure Web Application**
 ### After Deployment...
 > * Pull from GitHub
-> * Check for updates
+> * Check for updates / Update any dependencies
 > * Restart Service File
