@@ -1,1 +1,1 @@
-![](https://cs-p-hq.slack.com/files/U02BNAM7EJX/F02P2FB5TL7/image.png)
+![Wire Frame](https://cs-p-hq.slack.com/files/U02BNAM7EJX/F02P2FB5TL7/image.png)
