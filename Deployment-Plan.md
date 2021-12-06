@@ -11,4 +11,10 @@
 ### After Deployment...
 > * Pull from GitHub
 > * Check for updates / Update any dependencies
-> * Restart Service File
+> * Restart Service File (NginX)
+
+### Frequency
+> **Deploy Time: 10 P.M.**
+> **Commits: All git commits should be updated before deployment.**
+> **Website Update: 3 times a week**
+> **Back Up: All other members will take over the role if the Deployment Manager is absent/unavailable.**
