@@ -5,7 +5,7 @@
 > `flask==version`
 * **Java Web Application to input SSH into the server**
 * **Free domain name from freenom.com**
-* Domain name: dajicoders.cf; **Then connect server to domain**
+* Domain name: dajicoders.tk; **Then connect server to domain**
 * **Create service file to run Web Application**
 * **Set up NginX for HTTP in Web Applications**
 
