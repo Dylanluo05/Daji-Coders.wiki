@@ -2,3 +2,10 @@
 **Dylan & Alex : Travel Recommendation**
 >  On the navigation bar, you will be given selections to choose based on your interests to recommend you a place to travel.	 
 > >  Ex: Choose your preferred weather, types of foods, hobby → Recommended place shows up with details(image).
+* Input: The user can select quiz responses. 
+* Lists: The quiz choices will be stored in ordered sequences of elements.
+* Iteration: Users are able to take the quiz multiple times.
+* Output: After taking the quiz, users will be able to view their travel/vaction recommendation results based on their personalities.
+* Sequencing: Sequencing will be primarily be shown in the JavaScript code.
+
+
